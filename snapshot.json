@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-03T21:21:49",
+  "last_run": "2026-12-04T10:56:36",
   "active": {
     "rentcast|159 2nd st, apt 1101, jersey city, nj 07302": {
       "source": "rentcast",
@@ -22,26 +22,12 @@
       "address": "444 Washington Blvd, Jersey City, NJ 07310",
       "beds": 1,
       "baths": 1,
-      "sqft": 693,
-      "price": 3500,
+      "sqft": 778,
+      "price": 3430,
       "available": "Active",
       "url": "https://www.google.com/search?q=444+Washington+Blvd%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
       "floorplan_url": null,
       "id": "rentcast|444 washington blvd, jersey city, nj 07310"
-    },
-    "rentcast|148 1st st, unit 1689, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "148 1st St, Unit 1689, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 600,
-      "price": 3890,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=148+1st+St%2C+Unit+1689%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|148 1st st, unit 1689, jersey city, nj 07302"
     },
     "rentcast|160 morgan st, apt 2511, jersey city, nj 07302": {
       "source": "rentcast",
@@ -85,20 +71,6 @@
       "floorplan_url": null,
       "id": "rentcast|160 morgan st, apt 2209, jersey city, nj 07302"
     },
-    "rentcast|144 1st st, unit 6g, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "144 1st St, Unit 6G, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 770,
-      "price": 3950,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=144+1st+St%2C+Unit+6G%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|144 1st st, unit 6g, jersey city, nj 07302"
-    },
     "rentcast|160 morgan st, apt 1406, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
@@ -135,7 +107,7 @@
       "beds": 1,
       "baths": 1,
       "sqft": 787,
-      "price": 4260,
+      "price": 4460,
       "available": "Active",
       "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+2902%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
@@ -163,11 +135,39 @@
       "beds": 1,
       "baths": 1,
       "sqft": 782,
-      "price": 4225,
+      "price": 4425,
       "available": "Active",
       "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+3104%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
       "id": "rentcast|160 morgan st, apt 3104, jersey city, nj 07302"
+    },
+    "rentcast|242 10th st, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "242 10th St, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 915,
+      "price": 4350,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=242+10th+St%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|242 10th st, jersey city, nj 07302"
+    },
+    "rentcast|160 morgan st, apt 2502, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "160 Morgan St, Apt 2502, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 787,
+      "price": 4435,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+2502%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|160 morgan st, apt 2502, jersey city, nj 07302"
     },
     "rentcast|160 morgan st, apt 1505, jersey city, nj 07302": {
       "source": "rentcast",
@@ -177,7 +177,7 @@
       "beds": 1,
       "baths": 1,
       "sqft": 730,
-      "price": 4055,
+      "price": 4255,
       "available": "Active",
       "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+1505%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
@@ -197,20 +197,6 @@
       "floorplan_url": null,
       "id": "rentcast|249 8th st, apt 4, jersey city, nj 07302"
     },
-    "rentcast|242 10th st, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "242 10th St, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 915,
-      "price": 4350,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=242+10th+St%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|242 10th st, jersey city, nj 07302"
-    },
     "rentcast|160 morgan st, apt 2901, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
@@ -225,20 +211,6 @@
       "floorplan_url": null,
       "id": "rentcast|160 morgan st, apt 2901, jersey city, nj 07302"
     },
-    "rentcast|160 morgan st, apt 2502, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "160 Morgan St, Apt 2502, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 787,
-      "price": 4235,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+2502%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|160 morgan st, apt 2502, jersey city, nj 07302"
-    },
     "rentcast|160 morgan st, unit p210, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
@@ -247,39 +219,11 @@
       "beds": 1,
       "baths": 1,
       "sqft": 706,
-      "price": 4175,
+      "price": 4375,
       "available": "Active",
       "url": "https://www.google.com/search?q=160+Morgan+St%2C+Unit+P210%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
       "id": "rentcast|160 morgan st, unit p210, jersey city, nj 07302"
-    },
-    "rentcast|181 erie st, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "181 Erie St, Jersey City, NJ 07302",
-      "beds": 3,
-      "baths": 2.5,
-      "sqft": null,
-      "price": 4095,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=181+Erie+St%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|181 erie st, jersey city, nj 07302"
-    },
-    "rentcast|160 morgan st, apt 3310, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "160 Morgan St, Apt 3310, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 706,
-      "price": 4125,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+3310%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|160 morgan st, apt 3310, jersey city, nj 07302"
     },
     "rentcast|160 morgan st, apt 1405, jersey city, nj 07302": {
       "source": "rentcast",
@@ -309,6 +253,20 @@
       "floorplan_url": null,
       "id": "rentcast|150 bay st, apt 722, jersey city, nj 07302"
     },
+    "rentcast|160 morgan st, apt 3310, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "160 Morgan St, Apt 3310, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 706,
+      "price": 4125,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+3310%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|160 morgan st, apt 3310, jersey city, nj 07302"
+    },
     "rentcast|75 park ln s, unit 801, jersey city, nj 07310": {
       "source": "rentcast",
       "building": null,
@@ -331,7 +289,7 @@
       "beds": 1,
       "baths": 1,
       "sqft": 782,
-      "price": 4300,
+      "price": 4500,
       "available": "Active",
       "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+1504%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
@@ -351,20 +309,6 @@
       "floorplan_url": null,
       "id": "rentcast|160 1st st, jersey city, nj 07302"
     },
-    "rentcast|175 2nd st, unit 2302, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "175 2nd St, Unit 2302, Jersey City, NJ 07302",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 750,
-      "price": 4990,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=175+2nd+St%2C+Unit+2302%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|175 2nd st, unit 2302, jersey city, nj 07302"
-    },
     "rentcast|389 washington washington st, unit 8d, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
@@ -378,6 +322,20 @@
       "url": "https://www.google.com/search?q=389+Washington+Washington+St%2C+Unit+8D%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
       "id": "rentcast|389 washington washington st, unit 8d, jersey city, nj 07302"
+    },
+    "rentcast|175 2nd st, unit 2302, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "175 2nd St, Unit 2302, Jersey City, NJ 07302",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 750,
+      "price": 5180,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=175+2nd+St%2C+Unit+2302%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|175 2nd st, unit 2302, jersey city, nj 07302"
     },
     "rentcast|160 morgan st, apt 401, jersey city, nj 07302": {
       "source": "rentcast",
@@ -393,20 +351,6 @@
       "floorplan_url": null,
       "id": "rentcast|160 morgan st, apt 401, jersey city, nj 07302"
     },
-    "rentcast|75 park ln s, unit 219, jersey city, nj 07310": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "75 Park Ln S, Unit 219, Jersey City, NJ 07310",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1201,
-      "price": 5400,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=75+Park+Ln+S%2C+Unit+219%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|75 park ln s, unit 219, jersey city, nj 07310"
-    },
     "rentcast|210 9th st, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
@@ -420,6 +364,20 @@
       "url": "https://www.google.com/search?q=210+9th+St%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
       "id": "rentcast|210 9th st, jersey city, nj 07302"
+    },
+    "rentcast|75 park ln s, unit 219, jersey city, nj 07310": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "75 Park Ln S, Unit 219, Jersey City, NJ 07310",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1201,
+      "price": 5400,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=75+Park+Ln+S%2C+Unit+219%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|75 park ln s, unit 219, jersey city, nj 07310"
     },
     "rentcast|20 2nd st, unit 2610r, jersey city, nj 07302": {
       "source": "rentcast",
@@ -463,48 +421,6 @@
       "floorplan_url": null,
       "id": "rentcast|10 provost st, unit 610r, jersey city, nj 07302"
     },
-    "rentcast|20 2nd st, apt 1401, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "20 2nd St, Apt 1401, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 700,
-      "price": 3600,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=20+2nd+St%2C+Apt+1401%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|20 2nd st, apt 1401, jersey city, nj 07302"
-    },
-    "rentcast|205 10th st, apt 8s, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "205 10th St, Apt 8S, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 822,
-      "price": 3400,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=205+10th+St%2C+Apt+8S%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|205 10th st, apt 8s, jersey city, nj 07302"
-    },
-    "rentcast|160 morgan st, apt 408, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "160 Morgan St, Apt 408, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 770,
-      "price": 3625,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+408%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|160 morgan st, apt 408, jersey city, nj 07302"
-    },
     "rentcast|2 shore ln, apt 412, jersey city, nj 07310": {
       "source": "rentcast",
       "building": null,
@@ -519,19 +435,19 @@
       "floorplan_url": null,
       "id": "rentcast|2 shore ln, apt 412, jersey city, nj 07310"
     },
-    "rentcast|150 bay st, ph 1, jersey city, nj 07302": {
+    "rentcast|20 2nd st, apt 1401, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "150 Bay St, Ph 1, Jersey City, NJ 07302",
+      "address": "20 2nd St, Apt 1401, Jersey City, NJ 07302",
       "beds": 1,
       "baths": 1,
-      "sqft": 1235,
-      "price": 5400,
+      "sqft": 700,
+      "price": 3600,
       "available": "Active",
-      "url": "https://www.google.com/search?q=150+Bay+St%2C+Ph+1%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "url": "https://www.google.com/search?q=20+2nd+St%2C+Apt+1401%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|150 bay st, ph 1, jersey city, nj 07302"
+      "id": "rentcast|20 2nd st, apt 1401, jersey city, nj 07302"
     },
     "rentcast|20 newport pkwy, apt 2012, jersey city, nj 07310": {
       "source": "rentcast",
@@ -547,6 +463,62 @@
       "floorplan_url": null,
       "id": "rentcast|20 newport pkwy, apt 2012, jersey city, nj 07310"
     },
+    "rentcast|205 10th st, apt 8s, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "205 10th St, Apt 8S, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 822,
+      "price": 3400,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=205+10th+St%2C+Apt+8S%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|205 10th st, apt 8s, jersey city, nj 07302"
+    },
+    "rentcast|160 morgan st, apt 2702, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "160 Morgan St, Apt 2702, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 787,
+      "price": 4475,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+2702%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|160 morgan st, apt 2702, jersey city, nj 07302"
+    },
+    "rentcast|160 morgan st, apt 408, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "160 Morgan St, Apt 408, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 770,
+      "price": 3825,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+408%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|160 morgan st, apt 408, jersey city, nj 07302"
+    },
+    "rentcast|150 bay st, ph 1, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "150 Bay St, Ph 1, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 1235,
+      "price": 5400,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=150+Bay+St%2C+Ph+1%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|150 bay st, ph 1, jersey city, nj 07302"
+    },
     "rentcast|150 bay st, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
@@ -561,33 +533,19 @@
       "floorplan_url": null,
       "id": "rentcast|150 bay st, jersey city, nj 07302"
     },
-    "rentcast|160 morgan st, apt 2702, jersey city, nj 07302": {
+    "rentcast|75 park ln s, unit 507, jersey city, nj 07310": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "160 Morgan St, Apt 2702, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 787,
-      "price": 4275,
+      "address": "75 Park Ln S, Unit 507, Jersey City, NJ 07310",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1254,
+      "price": 6200,
       "available": "Active",
-      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+2702%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "url": "https://www.google.com/search?q=75+Park+Ln+S%2C+Unit+507%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|160 morgan st, apt 2702, jersey city, nj 07302"
-    },
-    "rentcast|236 2nd st, unit 3, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "236 2nd St, Unit 3, Jersey City, NJ 07302",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1175,
-      "price": 3300,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=236+2nd+St%2C+Unit+3%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|236 2nd st, unit 3, jersey city, nj 07302"
+      "id": "rentcast|75 park ln s, unit 507, jersey city, nj 07310"
     },
     "rentcast|20 2nd st, apt 307, jersey city, nj 07302": {
       "source": "rentcast",
@@ -603,19 +561,19 @@
       "floorplan_url": null,
       "id": "rentcast|20 2nd st, apt 307, jersey city, nj 07302"
     },
-    "rentcast|75 park ln s, unit 507, jersey city, nj 07310": {
+    "rentcast|236 2nd st, unit 3, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "75 Park Ln S, Unit 507, Jersey City, NJ 07310",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1254,
-      "price": 6200,
+      "address": "236 2nd St, Unit 3, Jersey City, NJ 07302",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1175,
+      "price": 3300,
       "available": "Active",
-      "url": "https://www.google.com/search?q=75+Park+Ln+S%2C+Unit+507%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
+      "url": "https://www.google.com/search?q=236+2nd+St%2C+Unit+3%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|75 park ln s, unit 507, jersey city, nj 07310"
+      "id": "rentcast|236 2nd st, unit 3, jersey city, nj 07302"
     },
     "rentcast|20 newport pkwy, apt 1812, jersey city, nj 07310": {
       "source": "rentcast",
@@ -659,19 +617,19 @@
       "floorplan_url": null,
       "id": "rentcast|45 river dr s, apt 3007, jersey city, nj 07310"
     },
-    "rentcast|389 washington ave, unit 26h, jersey city, nj 07306": {
+    "rentcast|205 10th st, apt 8q, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "389 Washington Ave, Unit 26H, Jersey City, NJ 07306",
+      "address": "205 10th St, Apt 8Q, Jersey City, NJ 07302",
       "beds": 1,
       "baths": 1,
-      "sqft": 750,
-      "price": 3800,
+      "sqft": 800,
+      "price": 3850,
       "available": "Active",
-      "url": "https://www.google.com/search?q=389+Washington+Ave%2C+Unit+26H%2C+Jersey+City%2C+NJ+07306+apartment+for+rent",
+      "url": "https://www.google.com/search?q=205+10th+St%2C+Apt+8Q%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|389 washington ave, unit 26h, jersey city, nj 07306"
+      "id": "rentcast|205 10th st, apt 8q, jersey city, nj 07302"
     },
     "rentcast|45 river dr s, unit 702r, jersey city, nj 07310": {
       "source": "rentcast",
@@ -687,19 +645,19 @@
       "floorplan_url": null,
       "id": "rentcast|45 river dr s, unit 702r, jersey city, nj 07310"
     },
-    "rentcast|205 10th st, apt 8q, jersey city, nj 07302": {
+    "rentcast|45 river dr s, apt 2207, jersey city, nj 07310": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "205 10th St, Apt 8Q, Jersey City, NJ 07302",
+      "address": "45 River Dr S, Apt 2207, Jersey City, NJ 07310",
       "beds": 1,
       "baths": 1,
-      "sqft": 800,
-      "price": 3850,
+      "sqft": null,
+      "price": 3295,
       "available": "Active",
-      "url": "https://www.google.com/search?q=205+10th+St%2C+Apt+8Q%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "url": "https://www.google.com/search?q=45+River+Dr+S%2C+Apt+2207%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|205 10th st, apt 8q, jersey city, nj 07302"
+      "id": "rentcast|45 river dr s, apt 2207, jersey city, nj 07310"
     },
     "rentcast|75 park ln s, unit 510j, jersey city, nj 07310": {
       "source": "rentcast",
@@ -715,47 +673,33 @@
       "floorplan_url": null,
       "id": "rentcast|75 park ln s, unit 510j, jersey city, nj 07310"
     },
-    "rentcast|45 river dr s, apt 2207, jersey city, nj 07310": {
+    "rentcast|389 washington ave, unit 26h, jersey city, nj 07306": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "45 River Dr S, Apt 2207, Jersey City, NJ 07310",
+      "address": "389 Washington Ave, Unit 26H, Jersey City, NJ 07306",
       "beds": 1,
       "baths": 1,
-      "sqft": null,
-      "price": 3295,
+      "sqft": 750,
+      "price": 3800,
       "available": "Active",
-      "url": "https://www.google.com/search?q=45+River+Dr+S%2C+Apt+2207%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
+      "url": "https://www.google.com/search?q=389+Washington+Ave%2C+Unit+26H%2C+Jersey+City%2C+NJ+07306+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|45 river dr s, apt 2207, jersey city, nj 07310"
+      "id": "rentcast|389 washington ave, unit 26h, jersey city, nj 07306"
     },
-    "rentcast|20 newport pkwy, unit 2311k, jersey city, nj 07310": {
+    "rentcast|144 1st st, unit 602, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "20 Newport Pkwy, Unit 2311K, Jersey City, NJ 07310",
+      "address": "144 1st St, Unit 602, Jersey City, NJ 07302",
       "beds": 2,
-      "baths": 2,
-      "sqft": 1270,
-      "price": 5500,
+      "baths": 2.5,
+      "sqft": 1227,
+      "price": 6200,
       "available": "Active",
-      "url": "https://www.google.com/search?q=20+Newport+Pkwy%2C+Unit+2311K%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
+      "url": "https://www.google.com/search?q=144+1st+St%2C+Unit+602%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|20 newport pkwy, unit 2311k, jersey city, nj 07310"
-    },
-    "rentcast|175 2nd st, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "175 2nd St, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 552,
-      "price": 3445,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=175+2nd+St%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|175 2nd st, jersey city, nj 07302"
+      "id": "rentcast|144 1st st, unit 602, jersey city, nj 07302"
     },
     "rentcast|160 morgan st, apt 2011, jersey city, nj 07302": {
       "source": "rentcast",
@@ -785,47 +729,19 @@
       "floorplan_url": null,
       "id": "rentcast|45 river dr s, apt 2712, jersey city, nj 07310"
     },
-    "rentcast|2 2nd st, apt 2005, jersey city, nj 07302": {
+    "rentcast|160 morgan st, apt 3711, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "2 2nd St, Apt 2005, Jersey City, NJ 07302",
-      "beds": 2,
-      "baths": 2.5,
-      "sqft": 1371,
-      "price": 7600,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=2+2nd+St%2C+Apt+2005%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|2 2nd st, apt 2005, jersey city, nj 07302"
-    },
-    "rentcast|144 1st st, unit 602, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "144 1st St, Unit 602, Jersey City, NJ 07302",
-      "beds": 2,
-      "baths": 2.5,
-      "sqft": 1227,
-      "price": 6200,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=144+1st+St%2C+Unit+602%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|144 1st st, unit 602, jersey city, nj 07302"
-    },
-    "rentcast|160 morgan st, apt 2711, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "160 Morgan St, Apt 2711, Jersey City, NJ 07302",
+      "address": "160 Morgan St, Apt 3711, Jersey City, NJ 07302",
       "beds": 2,
       "baths": 2,
       "sqft": 1077,
-      "price": 5950,
+      "price": 6050,
       "available": "Active",
-      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+2711%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+3711%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|160 morgan st, apt 2711, jersey city, nj 07302"
+      "id": "rentcast|160 morgan st, apt 3711, jersey city, nj 07302"
     },
     "rentcast|389 washington st, apt 15b, jersey city, nj 07302": {
       "source": "rentcast",
@@ -841,19 +757,61 @@
       "floorplan_url": null,
       "id": "rentcast|389 washington st, apt 15b, jersey city, nj 07302"
     },
-    "rentcast|160 morgan st, apt 3711, jersey city, nj 07302": {
+    "rentcast|175 2nd st, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "160 Morgan St, Apt 3711, Jersey City, NJ 07302",
+      "address": "175 2nd St, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 552,
+      "price": 3445,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=175+2nd+St%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|175 2nd st, jersey city, nj 07302"
+    },
+    "rentcast|2 2nd st, apt 2005, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "2 2nd St, Apt 2005, Jersey City, NJ 07302",
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": 1371,
+      "price": 7600,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=2+2nd+St%2C+Apt+2005%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|2 2nd st, apt 2005, jersey city, nj 07302"
+    },
+    "rentcast|160 morgan st, apt 2711, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "160 Morgan St, Apt 2711, Jersey City, NJ 07302",
       "beds": 2,
       "baths": 2,
       "sqft": 1077,
-      "price": 6050,
+      "price": 5950,
       "available": "Active",
-      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+3711%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "url": "https://www.google.com/search?q=160+Morgan+St%2C+Apt+2711%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|160 morgan st, apt 3711, jersey city, nj 07302"
+      "id": "rentcast|160 morgan st, apt 2711, jersey city, nj 07302"
+    },
+    "rentcast|20 newport pkwy, unit 2311k, jersey city, nj 07310": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "20 Newport Pkwy, Unit 2311K, Jersey City, NJ 07310",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1270,
+      "price": 5500,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=20+Newport+Pkwy%2C+Unit+2311K%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|20 newport pkwy, unit 2311k, jersey city, nj 07310"
     },
     "rentcast|10 provost st, unit 611r, jersey city, nj 07302": {
       "source": "rentcast",
@@ -869,20 +827,6 @@
       "floorplan_url": null,
       "id": "rentcast|10 provost st, unit 611r, jersey city, nj 07302"
     },
-    "rentcast|364 grove st, apt 1, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "364 Grove St, Apt 1, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 620,
-      "price": 2700,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=364+Grove+St%2C+Apt+1%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|364 grove st, apt 1, jersey city, nj 07302"
-    },
     "rentcast|20 2nd st, apt 2305, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
@@ -897,33 +841,19 @@
       "floorplan_url": null,
       "id": "rentcast|20 2nd st, apt 2305, jersey city, nj 07302"
     },
-    "rentcast|240 6th st, apt 2, jersey city, nj 07302": {
+    "rentcast|364 grove st, apt 1, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "240 6th St, Apt 2, Jersey City, NJ 07302",
-      "beds": 2,
+      "address": "364 Grove St, Apt 1, Jersey City, NJ 07302",
+      "beds": 1,
       "baths": 1,
-      "sqft": 900,
-      "price": 3750,
+      "sqft": 620,
+      "price": 2700,
       "available": "Active",
-      "url": "https://www.google.com/search?q=240+6th+St%2C+Apt+2%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "url": "https://www.google.com/search?q=364+Grove+St%2C+Apt+1%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|240 6th st, apt 2, jersey city, nj 07302"
-    },
-    "rentcast|2 shore ln, apt 309, jersey city, nj 07310": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "2 Shore Ln, Apt 309, Jersey City, NJ 07310",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1226,
-      "price": 5500,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=2+Shore+Ln%2C+Apt+309%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|2 shore ln, apt 309, jersey city, nj 07310"
+      "id": "rentcast|364 grove st, apt 1, jersey city, nj 07302"
     },
     "rentcast|160 1st st, unit 1004r, jersey city, nj 07302": {
       "source": "rentcast",
@@ -953,6 +883,34 @@
       "floorplan_url": null,
       "id": "rentcast|162 steuben st, apt 3, jersey city, nj 07302"
     },
+    "rentcast|240 6th st, apt 2, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "240 6th St, Apt 2, Jersey City, NJ 07302",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 900,
+      "price": 3750,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=240+6th+St%2C+Apt+2%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|240 6th st, apt 2, jersey city, nj 07302"
+    },
+    "rentcast|2 shore ln, apt 309, jersey city, nj 07310": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "2 Shore Ln, Apt 309, Jersey City, NJ 07310",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1226,
+      "price": 5500,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=2+Shore+Ln%2C+Apt+309%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|2 shore ln, apt 309, jersey city, nj 07310"
+    },
     "rentcast|1 shore ln, apt 2503, jersey city, nj 07310": {
       "source": "rentcast",
       "building": null,
@@ -966,20 +924,6 @@
       "url": "https://www.google.com/search?q=1+Shore+Ln%2C+Apt+2503%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
       "floorplan_url": null,
       "id": "rentcast|1 shore ln, apt 2503, jersey city, nj 07310"
-    },
-    "rentcast|205 10th st, apt 5e, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "205 10th St, Apt 5E, Jersey City, NJ 07302",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1350,
-      "price": 4500,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=205+10th+St%2C+Apt+5E%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|205 10th st, apt 5e, jersey city, nj 07302"
     },
     "rentcast|20 newport pkwy, apt 2007, jersey city, nj 07310": {
       "source": "rentcast",
@@ -995,20 +939,6 @@
       "floorplan_url": null,
       "id": "rentcast|20 newport pkwy, apt 2007, jersey city, nj 07310"
     },
-    "rentcast|75 park ln s, unit 1611, jersey city, nj 07310": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "75 Park Ln S, Unit 1611, Jersey City, NJ 07310",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 747,
-      "price": 4100,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=75+Park+Ln+S%2C+Unit+1611%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|75 park ln s, unit 1611, jersey city, nj 07310"
-    },
     "rentcast|10 provost st, unit 2601, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
@@ -1023,19 +953,19 @@
       "floorplan_url": null,
       "id": "rentcast|10 provost st, unit 2601, jersey city, nj 07302"
     },
-    "rentcast|1 harborside pl, jersey city, nj 07311": {
+    "rentcast|20 2nd st, apt 2008, jersey city, nj 07302": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "1 Harborside Pl, Jersey City, NJ 07311",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 769,
-      "price": 3555,
+      "address": "20 2nd St, Apt 2008, Jersey City, NJ 07302",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1170,
+      "price": 5500,
       "available": "Active",
-      "url": "https://www.google.com/search?q=1+Harborside+Pl%2C+Jersey+City%2C+NJ+07311+apartment+for+rent",
+      "url": "https://www.google.com/search?q=20+2nd+St%2C+Apt+2008%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|1 harborside pl, jersey city, nj 07311"
+      "id": "rentcast|20 2nd st, apt 2008, jersey city, nj 07302"
     },
     "rentcast|389 washington st, apt 22d, jersey city, nj 07302": {
       "source": "rentcast",
@@ -1065,19 +995,33 @@
       "floorplan_url": null,
       "id": "rentcast|10 provost st, unit 808, jersey city, nj 07302"
     },
-    "rentcast|20 2nd st, apt 2008, jersey city, nj 07302": {
+    "rentcast|1 harborside pl, jersey city, nj 07311": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "20 2nd St, Apt 2008, Jersey City, NJ 07302",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1170,
-      "price": 5500,
+      "address": "1 Harborside Pl, Jersey City, NJ 07311",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 769,
+      "price": 3555,
       "available": "Active",
-      "url": "https://www.google.com/search?q=20+2nd+St%2C+Apt+2008%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "url": "https://www.google.com/search?q=1+Harborside+Pl%2C+Jersey+City%2C+NJ+07311+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|20 2nd st, apt 2008, jersey city, nj 07302"
+      "id": "rentcast|1 harborside pl, jersey city, nj 07311"
+    },
+    "rentcast|221 pavonia ave, apt 1, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "221 Pavonia Ave, Apt 1, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": null,
+      "price": 2600,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=221+Pavonia+Ave%2C+Apt+1%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|221 pavonia ave, apt 1, jersey city, nj 07302"
     },
     "rentcast|160 morgan st, apt 3010, jersey city, nj 07302": {
       "source": "rentcast",
@@ -1107,19 +1051,33 @@
       "floorplan_url": null,
       "id": "rentcast|206 6th st, apt 2l, jersey city, nj 07302"
     },
-    "rentcast|221 pavonia ave, apt 1, jersey city, nj 07302": {
+    "rentcast|20 newport pkwy, apt 305, jersey city, nj 07310": {
       "source": "rentcast",
       "building": null,
       "unit": null,
-      "address": "221 Pavonia Ave, Apt 1, Jersey City, NJ 07302",
+      "address": "20 Newport Pkwy, Apt 305, Jersey City, NJ 07310",
       "beds": 1,
       "baths": 1,
-      "sqft": null,
-      "price": 2600,
+      "sqft": 840,
+      "price": 3750,
       "available": "Active",
-      "url": "https://www.google.com/search?q=221+Pavonia+Ave%2C+Apt+1%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "url": "https://www.google.com/search?q=20+Newport+Pkwy%2C+Apt+305%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
       "floorplan_url": null,
-      "id": "rentcast|221 pavonia ave, apt 1, jersey city, nj 07302"
+      "id": "rentcast|20 newport pkwy, apt 305, jersey city, nj 07310"
+    },
+    "rentcast|75 park ln s, unit 1611r, jersey city, nj 07310": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "75 Park Ln S, Unit 1611R, Jersey City, NJ 07310",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 747,
+      "price": 4100,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=75+Park+Ln+S%2C+Unit+1611R%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|75 park ln s, unit 1611r, jersey city, nj 07310"
     },
     "rentcast|1 shore ln, apt 602, jersey city, nj 07310": {
       "source": "rentcast",
@@ -1134,6 +1092,90 @@
       "url": "https://www.google.com/search?q=1+Shore+Ln%2C+Apt+602%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
       "floorplan_url": null,
       "id": "rentcast|1 shore ln, apt 602, jersey city, nj 07310"
+    },
+    "rentcast|75 park ln s, unit 3603, jersey city, nj 07310": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "75 Park Ln S, Unit 3603, Jersey City, NJ 07310",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1808,
+      "price": 10000,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=75+Park+Ln+S%2C+Unit+3603%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|75 park ln s, unit 3603, jersey city, nj 07310"
+    },
+    "rentcast|148 1st st, unit 1689, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "148 1st St, Unit 1689, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 600,
+      "price": 3890,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=148+1st+St%2C+Unit+1689%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|148 1st st, unit 1689, jersey city, nj 07302"
+    },
+    "rentcast|144 1st st, unit 6g, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "144 1st St, Unit 6G, Jersey City, NJ 07302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 770,
+      "price": 3950,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=144+1st+St%2C+Unit+6G%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|144 1st st, unit 6g, jersey city, nj 07302"
+    },
+    "rentcast|181 erie st, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "181 Erie St, Jersey City, NJ 07302",
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": null,
+      "price": 4095,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=181+Erie+St%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|181 erie st, jersey city, nj 07302"
+    },
+    "rentcast|205 10th st, apt 5e, jersey city, nj 07302": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "205 10th St, Apt 5E, Jersey City, NJ 07302",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1350,
+      "price": 4500,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=205+10th+St%2C+Apt+5E%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|205 10th st, apt 5e, jersey city, nj 07302"
+    },
+    "rentcast|75 park ln s, unit 1611, jersey city, nj 07310": {
+      "source": "rentcast",
+      "building": null,
+      "unit": null,
+      "address": "75 Park Ln S, Unit 1611, Jersey City, NJ 07310",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 747,
+      "price": 4100,
+      "available": "Active",
+      "url": "https://www.google.com/search?q=75+Park+Ln+S%2C+Unit+1611%2C+Jersey+City%2C+NJ+07310+apartment+for+rent",
+      "floorplan_url": null,
+      "id": "rentcast|75 park ln s, unit 1611, jersey city, nj 07310"
     },
     "rentcast|20 newport pkwy, apt 1603, jersey city, nj 07310": {
       "source": "rentcast",
@@ -1176,20 +1218,6 @@
       "url": "https://www.google.com/search?q=20+2nd+St%2C+Apt+2307%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
       "floorplan_url": null,
       "id": "rentcast|20 2nd st, apt 2307, jersey city, nj 07302"
-    },
-    "rentcast|20 2nd st, apt 206, jersey city, nj 07302": {
-      "source": "rentcast",
-      "building": null,
-      "unit": null,
-      "address": "20 2nd St, Apt 206, Jersey City, NJ 07302",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 675,
-      "price": 3400,
-      "available": "Active",
-      "url": "https://www.google.com/search?q=20+2nd+St%2C+Apt+206%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
-      "floorplan_url": null,
-      "id": "rentcast|20 2nd st, apt 206, jersey city, nj 07302"
     },
     "newport_rentals|lincoln house|residence 417": {
       "source": "newport_rentals",
@@ -2787,6 +2815,20 @@
       "floorplan_url": "https://adkastcdn.cachefly.net/common/uploads/adkast_messagekast_com/unit_documents/5506--173340-PSE_2BR_Line_12__FL_02-34_TYPICAL.pdf",
       "id": "newport_rentals|parkside east|residence 2612"
     },
+    "newport_rentals|waterside square south|residence 1401": {
+      "source": "newport_rentals",
+      "building": "Waterside Square South",
+      "unit": "Residence 1401",
+      "address": "35 River Drive South",
+      "beds": 2,
+      "baths": 1.0,
+      "sqft": 893,
+      "price": 3892,
+      "available": "Available 1/30/2027",
+      "url": "https://www.newportrentals.com/apartments-jersey-city-for-rent/",
+      "floorplan_url": "https://adkastcdn.cachefly.net/common/uploads/adkast_messagekast_com/unit_documents/5506--12434-WSS_2BR__Line_01_FL_04-22.pdf",
+      "id": "newport_rentals|waterside square south|residence 1401"
+    },
     "newport_rentals|waterside square south|residence 1409": {
       "source": "newport_rentals",
       "building": "Waterside Square South",
@@ -2842,6 +2884,20 @@
       "url": "https://www.newportrentals.com/apartments-jersey-city-for-rent/",
       "floorplan_url": "https://adkastcdn.cachefly.net/common/uploads/adkast_messagekast_com/unit_documents/5506--13439-WSN_2BR_Line_01_FL_04-22.pdf",
       "id": "newport_rentals|waterside square north|residence 801"
+    },
+    "newport_rentals|waterside square north|residence 2101": {
+      "source": "newport_rentals",
+      "building": "Waterside Square North",
+      "unit": "Residence 2101",
+      "address": "55 River Drive South",
+      "beds": 2,
+      "baths": 1.0,
+      "sqft": 893,
+      "price": 4012,
+      "available": "Available 2/15/2027",
+      "url": "https://www.newportrentals.com/apartments-jersey-city-for-rent/",
+      "floorplan_url": "https://adkastcdn.cachefly.net/common/uploads/adkast_messagekast_com/unit_documents/5506--13439-WSN_2BR_Line_01_FL_04-22.pdf",
+      "id": "newport_rentals|waterside square north|residence 2101"
     },
     "newport_rentals|waterside square north|residence 909": {
       "source": "newport_rentals",
@@ -3118,7 +3174,7 @@
       "baths": 2.0,
       "sqft": 1148,
       "price": 4812,
-      "available": "Available 12/4/2026",
+      "available": "Available Now",
       "url": "https://www.newportrentals.com/apartments-jersey-city-for-rent/",
       "floorplan_url": "https://adkastcdn.cachefly.net/common/uploads/adkast_messagekast_com/unit_documents/5506--102344-PAC_2BR_LINE_12_FL_02-30_alt_WD.pdf",
       "id": "newport_rentals|pacific|residence 612"
@@ -3893,6 +3949,20 @@
       "floorplan_url": "https://adkastcdn.cachefly.net/common/uploads/adkast_messagekast_com/unit_documents/6425--17854-BIS_2BR_Line_01_Fl_7-32_B4-1.pdf",
       "id": "newport_rentals|bisby|residence 2601"
     },
+    "newport_rentals|beach|residence 526": {
+      "source": "newport_rentals",
+      "building": "Beach",
+      "unit": "Residence 526",
+      "address": "180 River Drive",
+      "beds": 2,
+      "baths": 2.0,
+      "sqft": 1166,
+      "price": 6817,
+      "available": "Available 1/12/2027",
+      "url": "https://www.newportrentals.com/apartments-jersey-city-for-rent/",
+      "floorplan_url": "https://adkastcdn.cachefly.net/common/uploads/adkast_messagekast_com/unit_documents/6038--192254-BEA_2BR_Line26_Fl_2-23_typical.pdf",
+      "id": "newport_rentals|beach|residence 526"
+    },
     "newport_rentals|parkside west|residence 406": {
       "source": "newport_rentals",
       "building": "Parkside West",
@@ -4126,7 +4196,7 @@
       "baths": 1,
       "sqft": 778,
       "price": 3430,
-      "available": "2026-12-04",
+      "available": "2026-12-05",
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-003-3143",
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-003-3143"
@@ -4140,7 +4210,7 @@
       "baths": 1,
       "sqft": 778,
       "price": 3480,
-      "available": "2026-12-04",
+      "available": "2026-12-05",
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-004-4117",
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-004-4117"
@@ -4154,7 +4224,7 @@
       "baths": 1,
       "sqft": 693,
       "price": 3500,
-      "available": "2026-12-04",
+      "available": "2026-12-05",
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-002-2219",
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-002-2219"
@@ -4182,24 +4252,10 @@
       "baths": 1,
       "sqft": 817,
       "price": 3640,
-      "available": "2026-12-04",
+      "available": "2026-12-05",
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-002-2128",
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-002-2128"
-    },
-    "avalon|AVB-NJ002-003-3138": {
-      "source": "avalon",
-      "building": "Avalon Cove",
-      "unit": "3138",
-      "address": "444 Washington Boulevard 3138, Jersey City, NJ 07310",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 778,
-      "price": 3680,
-      "available": "2026-12-04",
-      "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-003-3138",
-      "floorplan_url": null,
-      "id": "avalon|AVB-NJ002-003-3138"
     },
     "avalon|AVB-NJ002-002-2121": {
       "source": "avalon",
@@ -4308,7 +4364,7 @@
       "baths": 1,
       "sqft": 1039,
       "price": 4000,
-      "available": "2026-12-04",
+      "available": "2026-12-05",
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-004-4403",
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-004-4403"
@@ -4322,7 +4378,7 @@
       "baths": 2,
       "sqft": 1351,
       "price": 4290,
-      "available": "2026-12-04",
+      "available": "2026-12-05",
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-005-5539",
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-005-5539"
@@ -4335,7 +4391,7 @@
       "beds": 2,
       "baths": 2,
       "sqft": 1140,
-      "price": 4505,
+      "price": 4490,
       "available": "2026-12-08",
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-006-6153",
       "floorplan_url": null,
@@ -4425,6 +4481,20 @@
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-005-5133"
     },
+    "avalon|AVB-NJ002-006-6142": {
+      "source": "avalon",
+      "building": "Avalon Cove",
+      "unit": "6142",
+      "address": "444 Washington Boulevard 6142, Jersey City, NJ 07310",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1140,
+      "price": 4690,
+      "available": "2026-12-05",
+      "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-006-6142",
+      "floorplan_url": null,
+      "id": "avalon|AVB-NJ002-006-6142"
+    },
     "avalon|AVB-NJ002-003-3136": {
       "source": "avalon",
       "building": "Avalon Cove",
@@ -4439,20 +4509,6 @@
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-003-3136"
     },
-    "avalon|AVB-NJ002-006-6142": {
-      "source": "avalon",
-      "building": "Avalon Cove",
-      "unit": "6142",
-      "address": "444 Washington Boulevard 6142, Jersey City, NJ 07310",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1140,
-      "price": 4705,
-      "available": "2026-12-04",
-      "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-006-6142",
-      "floorplan_url": null,
-      "id": "avalon|AVB-NJ002-006-6142"
-    },
     "avalon|AVB-NJ002-006-6353": {
       "source": "avalon",
       "building": "Avalon Cove",
@@ -4461,7 +4517,7 @@
       "beds": 2,
       "baths": 2,
       "sqft": 1140,
-      "price": 4730,
+      "price": 4715,
       "available": "2027-02-18",
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-006-6353",
       "floorplan_url": null,
@@ -4475,11 +4531,25 @@
       "beds": 2,
       "baths": 2,
       "sqft": 1152,
-      "price": 4745,
-      "available": "2026-12-04",
+      "price": 4730,
+      "available": "2026-12-05",
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-006-6251",
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-006-6251"
+    },
+    "avalon|AVB-NJ002-001-1417": {
+      "source": "avalon",
+      "building": "Avalon Cove",
+      "unit": "1417",
+      "address": "444 Washington Boulevard 1417, Jersey City, NJ 07310",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1318,
+      "price": 4745,
+      "available": "2026-12-05",
+      "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-001-1417",
+      "floorplan_url": null,
+      "id": "avalon|AVB-NJ002-001-1417"
     },
     "avalon|AVB-NJ002-004-4114": {
       "source": "avalon",
@@ -4494,20 +4564,6 @@
       "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-004-4114",
       "floorplan_url": null,
       "id": "avalon|AVB-NJ002-004-4114"
-    },
-    "avalon|AVB-NJ002-001-1417": {
-      "source": "avalon",
-      "building": "Avalon Cove",
-      "unit": "1417",
-      "address": "444 Washington Boulevard 1417, Jersey City, NJ 07310",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1318,
-      "price": 4765,
-      "available": "2026-12-04",
-      "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-001-1417",
-      "floorplan_url": null,
-      "id": "avalon|AVB-NJ002-001-1417"
     },
     "avalon|AVB-NJ002-002-2424": {
       "source": "avalon",
@@ -15063,6 +15119,40 @@
         "id": "newport_rentals|beach|residence 704"
       },
       "removed_on": "2026-12-03"
+    },
+    "rentcast|20 2nd st, apt 206, jersey city, nj 07302": {
+      "listing": {
+        "source": "rentcast",
+        "building": null,
+        "unit": null,
+        "address": "20 2nd St, Apt 206, Jersey City, NJ 07302",
+        "beds": 1,
+        "baths": 1,
+        "sqft": 675,
+        "price": 3400,
+        "available": "Active",
+        "url": "https://www.google.com/search?q=20+2nd+St%2C+Apt+206%2C+Jersey+City%2C+NJ+07302+apartment+for+rent",
+        "floorplan_url": null,
+        "id": "rentcast|20 2nd st, apt 206, jersey city, nj 07302"
+      },
+      "removed_on": "2026-12-04"
+    },
+    "avalon|AVB-NJ002-003-3138": {
+      "listing": {
+        "source": "avalon",
+        "building": "Avalon Cove",
+        "unit": "3138",
+        "address": "444 Washington Boulevard 3138, Jersey City, NJ 07310",
+        "beds": 1,
+        "baths": 1,
+        "sqft": 778,
+        "price": 3680,
+        "available": "2026-12-04",
+        "url": "https://www.avaloncommunities.com/new-jersey/jersey-city-apartments/avalon-cove/apartment/NJ002-NJ002-003-3138",
+        "floorplan_url": null,
+        "id": "avalon|AVB-NJ002-003-3138"
+      },
+      "removed_on": "2026-12-04"
     }
   }
 }
